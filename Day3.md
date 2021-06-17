@@ -1,0 +1,1 @@
+Today we used https://materializecss.com to customize our own website which is super bad (file:///Users/hegangfeng/Desktop/work/home.html). It is the third day of our lesson. https://materializecss.com has a lot of different css codes and can help us create our website after. 
