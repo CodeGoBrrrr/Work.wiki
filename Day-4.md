@@ -1,0 +1,1 @@
+Today we learned how to do Java script. We wrote a lot of code and made a times table machine. 
