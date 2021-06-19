@@ -1,0 +1,1 @@
+We learned json and it was very cool. We made a code to access another file with all the json things in it. It is static so it won't change the numbers, we are going to make it update every ay next class. Very excite. 
