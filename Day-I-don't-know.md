@@ -1,0 +1,1 @@
+Today we use api and stuff to make a live covid ranking thing. We made a function to access an online changing api thing that changes. 
