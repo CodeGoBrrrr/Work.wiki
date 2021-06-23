@@ -1,0 +1,1 @@
+I made a new dashboard with some the old links on it. It has a map on it and the original things. I also made it so you can visit the full map. You can zoom in and out of the map. Here is the link to the very unfinished website:https://codegobrrrr.github.io/Work/dash.html. 
