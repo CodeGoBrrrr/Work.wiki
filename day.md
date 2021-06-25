@@ -1,0 +1,1 @@
+Today we added the graph to dash.html. It also can change. It was easy cause we just ctrl c ctrl v the code to the file. https://codegobrrrr.github.io/Work/dash.html :)
